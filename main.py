@@ -7,13 +7,22 @@ The gate wants exactly one UTF-8 line of 1-160 characters.
 
 import os
 
-# The line, as witnessed by the fridge light: a concrete leftover, the
-# muttered excuse, who takes the blame at breakfast, and a final twist.
+# The line, as witnessed by the fridge light: a concrete leftover
+# (the sister's birthday cake, her name still in the icing), the
+# muttered mid-bite excuse ("evening out" the slices), who takes the
+# blame at breakfast (Mom), and the twist that reframes the blame:
+# Mom has been evening it out too. "Again" is the light's long night
+# talking — this is not the first raid it has lit.
+# (First draft ran 168 chars, over the 160 gate; this one is tighter
+# and the image is sharper.)
 LINE = (
-    "You're eating the last lemon bar Mom hid behind the pickles, "
-    "muttering 'she makes too many anyway' — Dad's sleepwalking "
-    "takes the blame at breakfast, and he'll confess."
+    "You're 'evening out' your sister's birthday cake again, eating "
+    "through her name in icing; Mom gets blamed at breakfast, "
+    "though she's been evening it too."
 )
+
+assert 1 <= len(LINE) <= 160, f"entry line is {len(LINE)} chars, gate is 1-160"
+assert "\n" not in LINE, "entry must be a single line"
 
 
 def main() -> None:
